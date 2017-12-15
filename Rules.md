@@ -1,15 +1,5 @@
 **NOTE:** For any terms that are unclear, please see [PE File Format](pe-file-format) for more information
 
-# Table of Contents
-
-- [ `check_imported_dlls.py`](https://gitlab.ares.lan/850-CPT/static_malware_analysis/wikis/rules#check_imported_dllspy)
-- [ `check_dos_stub.py`](https://gitlab.ares.lan/850-CPT/static_malware_analysis/wikis/rules#check_dos_stubpy)
-- [ `check_section_permissions.py`](https://gitlab.ares.lan/850-CPT/static_malware_analysis/wikis/rules#check_section_permissionspy)
-- [ `check_entropy.py`](https://gitlab.ares.lan/850-CPT/static_malware_analysis/wikis/rules#check_entropypy)
-- [ `check_section_names.py`](https://gitlab.ares.lan/850-CPT/static_malware_analysis/wikis/rules#check_section_namespy)
-- [ `check_section_sizes.py`](https://gitlab.ares.lan/850-CPT/static_malware_analysis/wikis/rules#check_section_sizespy)
-- [ `check_section_strings.py`](https://gitlab.ares.lan/850-CPT/static_malware_analysis/wikis/rules#check_section_stringspy)
-
 ---
 
 ## `check_imported_dlls.py`
