@@ -1,3 +1,13 @@
+# tl;dr
+
+Download the repo and `cd` into it. Then run the following command.
+
+```Bash
+python main.py <path to file to parse>
+```
+
+This will run all rules against the file and display any rules that flagged during parsing. `main.py` is a simple script that uses the `PE` class implemented in `pe.py` to parse the file you supply at the command line. Then, `main.py` loops through all the rules in the `rules` directory and runs each rule's `run` function on the result from the `PE` parser class and displays any alerts generated from the rules.
+
 # What does this tool do?
 
 Malware analysis theory has been standardized in industry. It consists of 3 steps:
@@ -22,3 +32,4 @@ Check Entropy: This rule measures the entropy of the sections defined in the fil
 * `Check Section Sizes`: This rule is meant to help ID unknown packers. Packers will usually specify a particular section to hold the unpacked data. This section will likely have a SizeOfRawData in the section header of 0 but a VirtualSize greater than 0 (both fields taken from the section header). This indicates a section that takes up no space on disk but will take up space in virtual memory when the process runs.
 
 * `Check Section Strings`: This rule is meant to quickly ID important strings across different sections of the executable. The benefit here of aligning strings to a particular section is to correlate functionality with other alerts for a given section. Also, this rule parses strings outside all defined sections in the executable to detect possible disk persistence. To be clear, this rule extracts all strings from the file. However, it is done section by section to provide context for the strings extracted.
+
